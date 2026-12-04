@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T01:10:08.157Z",
-  "matched": 0,
+  "updatedAt": "2026-12-04T03:39:09.735Z",
+  "matched": 1,
   "total": 31,
   "prices": {
     "RTX 5090": {
@@ -20,6 +20,16 @@
         {
           "date": "2026-09-10",
           "price": 145000000
+        }
+      ]
+    },
+    "RTX 4070 SUPER": {
+      "price": 300080000,
+      "url": "https://shopee.vn/product/1924829581/54216757715",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 300080000
         }
       ]
     },
